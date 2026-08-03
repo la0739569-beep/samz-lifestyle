@@ -1,2 +1,2 @@
-# samz-lifestyle
+# SAMZ-Lifestyle
 SAMZ Lifestyle Shopping Website
