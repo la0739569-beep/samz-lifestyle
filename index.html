@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAMZ Lifestyle — Premium Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#"><span>SAM</span>Z <small>LIFESTYLE</small></a>
+    <button class="menu" id="menuBtn">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a>
+      <a href="#seller">Sell with us</a>
+    </nav>
+    <div class="actions"><button>⌕</button><button id="cartBtn">🛒 <b id="cartCount">0</b></button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">SAMZ LIFESTYLE • GLOBAL SHOPPING</p>
+        <h1>Style your world.<br><i>Shop without limits.</i></h1>
+        <p class="sub">Discover fashion, lifestyle, gadgets and everyday essentials — curated for modern shoppers everywhere.</p>
+        <a class="cta" href="#shop">Explore Collection →</a>
+      </div>
+      <div class="hero-card"><span>NEW DROP</span><strong>Premium<br>Essentials</strong><small>Worldwide delivery</small></div>
+    </section>
+
+    <section class="strip">
+      <span>FREE SHIPPING ON SELECT ORDERS</span><span>SECURE CHECKOUT</span><span>SELL • DEAL • GROW</span>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head"><div><p class="eyebrow">DISCOVER</p><h2>Shop by category</h2></div></div>
+      <div class="categories">
+        <button>Fashion <span>→</span></button><button>Gadgets <span>→</span></button>
+        <button>Electronics <span>→</span></button><button>Home & Living <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-head"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Featured products</h2></div><button class="outline">View all</button></div>
+      <div class="products" id="products"></div>
+    </section>
+
+    <section class="seller" id="seller">
+      <div><p class="eyebrow">FOR BUSINESS</p><h2>Sell on SAMZ Lifestyle.</h2><p>Bring your products to a global audience. Build your store, manage orders and grow your business.</p></div>
+      <button class="cta">Become a Seller →</button>
+    </section>
+  </main>
+
+  <footer><div class="logo"><span>SAM</span>Z <small>LIFESTYLE</small></div><p>Premium shopping for a connected world.</p><p>© 2026 SAMZ Lifestyle</p></footer>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-top"><h3>Your Cart</h3><button id="closeCart">×</button></div>
+    <div id="cartItems"><p class="empty">Your cart is empty.</p></div>
+    <div class="total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+    <button class="checkout">Proceed to Checkout</button>
+  </div>
+  <div class="shade" id="shade"></div>
+  <script src="script.js"></script>
+</body>
+</html>
